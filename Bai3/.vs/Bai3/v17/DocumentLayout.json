@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|solutionrelative:controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|d:\\dowload game\\2001230161_14dhth07_tuan5\\bai3\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|solutionrelative:views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\views\\sanpham\\danhsachloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|solutionrelative:views\\sanpham\\danhsachloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\views\\sanpham\\hienthiloaisanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|solutionrelative:views\\sanpham\\hienthiloaisanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\views\\sanpham\\danhsachsanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|solutionrelative:views\\sanpham\\danhsachsanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\views\\sanpham\\hienthisanphamtheoloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|solutionrelative:views\\sanpham\\hienthisanphamtheoloai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|solutionrelative:models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|solutionrelative:models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\models\\loai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D0E7C40-DDFD-4C4D-B24A-0EDEE7246CB3}|Bai3.csproj|solutionrelative:models\\loai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SanPhamController.cs",
+              "ToolTip": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAADwvxYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:39:04.629Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DanhSachLoai.cshtml",
+              "DocumentMoniker": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Views\\SanPham\\DanhSachLoai.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPham\\DanhSachLoai.cshtml",
+              "ToolTip": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Views\\SanPham\\DanhSachLoai.cshtml",
+              "RelativeToolTip": "Views\\SanPham\\DanhSachLoai.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T16:01:41.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DanhSachSanPham.cshtml",
+              "DocumentMoniker": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Views\\SanPham\\DanhSachSanPham.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPham\\DanhSachSanPham.cshtml",
+              "ToolTip": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Views\\SanPham\\DanhSachSanPham.cshtml",
+              "RelativeToolTip": "Views\\SanPham\\DanhSachSanPham.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T15:49:01.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HienThiSanPhamTheoLoai.cshtml",
+              "DocumentMoniker": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Views\\SanPham\\HienThiSanPhamTheoLoai.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPham\\HienThiSanPhamTheoLoai.cshtml",
+              "ToolTip": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Views\\SanPham\\HienThiSanPhamTheoLoai.cshtml",
+              "RelativeToolTip": "Views\\SanPham\\HienThiSanPhamTheoLoai.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T15:02:50.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HienThiLoaiSanPham.cshtml",
+              "DocumentMoniker": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Views\\SanPham\\HienThiLoaiSanPham.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPham\\HienThiLoaiSanPham.cshtml",
+              "ToolTip": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Views\\SanPham\\HienThiLoaiSanPham.cshtml",
+              "RelativeToolTip": "Views\\SanPham\\HienThiLoaiSanPham.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T12:28:19.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Views\\SanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPham\\Index.cshtml",
+              "ToolTip": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Views\\SanPham\\Index.cshtml",
+              "RelativeToolTip": "Views\\SanPham\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T09:50:02.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Models\\KhachHang.cs",
+              "RelativeDocumentMoniker": "Models\\KhachHang.cs",
+              "ToolTip": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Models\\KhachHang.cs",
+              "RelativeToolTip": "Models\\KhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:00:54.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "Models\\SanPham.cs",
+              "ToolTip": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Models\\SanPham.cs",
+              "RelativeToolTip": "Models\\SanPham.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T08:58:14.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Loai.cs",
+              "DocumentMoniker": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Models\\Loai.cs",
+              "RelativeDocumentMoniker": "Models\\Loai.cs",
+              "ToolTip": "D:\\DOWLOAD GAME\\2001230161_14DHTH07_Tuan5\\Bai3\\Models\\Loai.cs",
+              "RelativeToolTip": "Models\\Loai.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T08:57:21.664Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

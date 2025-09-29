@@ -1,0 +1,46 @@
+﻿@model IEnumerable<Bai3.Models.Loai>
+
+@{
+    ViewBag.Title = "Danh sách loại sản phẩm";
+}
+
+<h2>Danh sách loại sản phẩm</h2>
+
+<div class="col-md-8 mb-3">
+    @using (Html.BeginForm("DanhSachLoai", "SanPham", FormMethod.Get))
+    {
+        <div class="input-group">
+            <input type="text" name="search" class="form-control"
+                   placeholder="Tìm kiếm loại sản phẩm..."
+                   value="@ViewBag.Search" />
+            <button class="btn btn-outline-secondary" type="submit">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+    }
+</div>
+
+<table class="table table-bordered">
+    <thead class="table-primary">
+        <tr>
+            <th>Mã loại</th>
+            <th>Tên loại</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var loai in Model)
+        {
+            <tr>
+                <td>@loai.MaLoai</td>
+                <td>
+                    <a href="@Url.Action("HienThiSanPhamTheoLoai", "SanPham", new { maLoai = loai.MaLoai }, null)"
+                       style="text-decoration: none;">
+                        @loai.TenLoai
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<p>Tổng số: @Model.Count() loại sản phẩm</p>

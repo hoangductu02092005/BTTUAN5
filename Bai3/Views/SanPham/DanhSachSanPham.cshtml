@@ -1,0 +1,52 @@
+﻿@model IEnumerable<Bai3.Models.SanPham>
+
+@{
+    ViewBag.Title = "Danh sách sản phẩm";
+}
+
+<h2>Danh sách sản phẩm</h2>
+
+<div class="col-md-8 mb-3">
+    @using (Html.BeginForm("DanhSachSanPham", "SanPham", FormMethod.Get))
+    {
+        <div class="input-group">
+            <input type="text" name="search" class="form-control"
+                   placeholder="Tìm kiếm sản phẩm..."
+                   value="@ViewBag.Search" />
+            <button class="btn btn-outline-secondary" type="submit">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+    }
+</div>
+
+<table class="table table-bordered">
+    <thead class="table-primary">
+        <tr>
+            <th>Mã sản phẩm</th>
+            <th>Tên sản phẩm</th>
+            <th>Đường dẫn</th>
+            <th>Giá</th>
+            <th>Mô tả</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var sp in Model)
+        {
+            <tr>
+                <td>@sp.MaSP</td>
+                <td>
+                    <a href="@Url.Action("HienThiSanPham", "SanPham", new { id = sp.MaSP }, null)"
+                       style="text-decoration: none;">
+                        @sp.TenSP
+                    </a>
+                </td>
+                <td>@sp.DuongDan</td>
+                <td>@sp.Gia</td>
+                <td>@sp.MoTa</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<p>Tổng số: @Model.Count() sản phẩm</p>
